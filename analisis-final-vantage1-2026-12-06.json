@@ -1,0 +1,239 @@
+{
+  "generated_at": "2026-12-06T03:14:17.863Z",
+  "interval_s": 300,
+  "total_requests": 2308,
+  "window": {
+    "first_slot": "2026-12-03T01:00:00.000Z",
+    "last_slot": "2026-12-05T04:10:00.000Z",
+    "expected_slots": 615
+  },
+  "vantages": [
+    "dayita-vm-1"
+  ],
+  "per_endpoint": [
+    {
+      "endpoint": "status",
+      "samples": 577,
+      "availability_pct": 97.23,
+      "p50_ms": 1240,
+      "p95_ms": 1994,
+      "incidents": [
+        {
+          "from_slot": "2026-12-03T01:05:00.000Z",
+          "to_slot": "2026-12-03T03:45:00.000Z",
+          "failing_slots": 15,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        },
+        {
+          "from_slot": "2026-12-04T23:05:00.000Z",
+          "to_slot": "2026-12-04T23:05:00.000Z",
+          "failing_slots": 1,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        }
+      ]
+    },
+    {
+      "endpoint": "tasks_list",
+      "samples": 577,
+      "availability_pct": 97.23,
+      "p50_ms": 198,
+      "p95_ms": 305,
+      "incidents": [
+        {
+          "from_slot": "2026-12-03T01:05:00.000Z",
+          "to_slot": "2026-12-03T03:45:00.000Z",
+          "failing_slots": 15,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        },
+        {
+          "from_slot": "2026-12-04T23:05:00.000Z",
+          "to_slot": "2026-12-04T23:05:00.000Z",
+          "failing_slots": 1,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        }
+      ]
+    },
+    {
+      "endpoint": "settled",
+      "samples": 577,
+      "availability_pct": 97.23,
+      "p50_ms": 327,
+      "p95_ms": 514,
+      "incidents": [
+        {
+          "from_slot": "2026-12-03T01:05:00.000Z",
+          "to_slot": "2026-12-03T03:45:00.000Z",
+          "failing_slots": 15,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        },
+        {
+          "from_slot": "2026-12-04T23:05:00.000Z",
+          "to_slot": "2026-12-04T23:05:00.000Z",
+          "failing_slots": 1,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        }
+      ]
+    },
+    {
+      "endpoint": "task_detail",
+      "samples": 577,
+      "availability_pct": 97.23,
+      "p50_ms": 303,
+      "p95_ms": 491,
+      "incidents": [
+        {
+          "from_slot": "2026-12-03T01:05:00.000Z",
+          "to_slot": "2026-12-03T03:45:00.000Z",
+          "failing_slots": 15,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        },
+        {
+          "from_slot": "2026-12-04T23:05:00.000Z",
+          "to_slot": "2026-12-04T23:05:00.000Z",
+          "failing_slots": 1,
+          "vantage_agreement": "1/1",
+          "responses_seen": [
+            "network: fetch failed"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_gaps": [
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-03T01:40:00.000Z",
+      "to_slot": "2026-12-03T02:55:00.000Z",
+      "missing_slots": 16
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-03T03:35:00.000Z",
+      "to_slot": "2026-12-03T03:40:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-03T05:50:00.000Z",
+      "to_slot": "2026-12-03T05:55:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-03T07:50:00.000Z",
+      "to_slot": "2026-12-03T07:55:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-03T09:40:00.000Z",
+      "to_slot": "2026-12-03T09:40:00.000Z",
+      "missing_slots": 1
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-03T12:05:00.000Z",
+      "to_slot": "2026-12-03T12:10:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-03T17:50:00.000Z",
+      "to_slot": "2026-12-03T17:55:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T00:10:00.000Z",
+      "to_slot": "2026-12-04T00:15:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T02:20:00.000Z",
+      "to_slot": "2026-12-04T02:25:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T05:20:00.000Z",
+      "to_slot": "2026-12-04T05:25:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T07:35:00.000Z",
+      "to_slot": "2026-12-04T07:40:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T10:05:00.000Z",
+      "to_slot": "2026-12-04T10:10:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T12:25:00.000Z",
+      "to_slot": "2026-12-04T12:25:00.000Z",
+      "missing_slots": 1
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T13:55:00.000Z",
+      "to_slot": "2026-12-04T13:55:00.000Z",
+      "missing_slots": 1
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T17:25:00.000Z",
+      "to_slot": "2026-12-04T17:25:00.000Z",
+      "missing_slots": 1
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T17:50:00.000Z",
+      "to_slot": "2026-12-04T17:55:00.000Z",
+      "missing_slots": 2
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T20:10:00.000Z",
+      "to_slot": "2026-12-04T20:10:00.000Z",
+      "missing_slots": 1
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-04T23:10:00.000Z",
+      "to_slot": "2026-12-04T23:10:00.000Z",
+      "missing_slots": 1
+    },
+    {
+      "vantage": "dayita-vm-1",
+      "from_slot": "2026-12-05T01:10:00.000Z",
+      "to_slot": "2026-12-05T01:10:00.000Z",
+      "missing_slots": 1
+    }
+  ]
+}

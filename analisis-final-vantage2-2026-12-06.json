@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-06T03:14:18.037Z",
+  "interval_s": 300,
+  "total_requests": 28,
+  "window": {
+    "first_slot": "2026-12-03T13:28:54.730Z",
+    "last_slot": "2026-12-05T22:29:29.497Z",
+    "expected_slots": 685
+  },
+  "vantages": [
+    "github-actions"
+  ],
+  "per_endpoint": [
+    {
+      "endpoint": "status",
+      "samples": 7,
+      "availability_pct": 100,
+      "p50_ms": 871,
+      "p95_ms": 899,
+      "incidents": []
+    },
+    {
+      "endpoint": "tasks_list",
+      "samples": 7,
+      "availability_pct": 100,
+      "p50_ms": 163,
+      "p95_ms": 189,
+      "incidents": []
+    },
+    {
+      "endpoint": "settled",
+      "samples": 7,
+      "availability_pct": 100,
+      "p50_ms": 320,
+      "p95_ms": 504,
+      "incidents": []
+    },
+    {
+      "endpoint": "task_detail",
+      "samples": 7,
+      "availability_pct": 100,
+      "p50_ms": 320,
+      "p95_ms": 418,
+      "incidents": []
+    }
+  ],
+  "probe_gaps": [
+    {
+      "vantage": "github-actions",
+      "from_slot": "2026-12-03T13:33:54.730Z",
+      "to_slot": "2026-12-05T22:29:29.497Z",
+      "missing_slots": 684
+    }
+  ]
+}
